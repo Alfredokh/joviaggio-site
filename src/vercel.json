@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "env": {
+    "VITE_EMAIL_API_URL": "@email-api-url"
+  },
+  "build": {
+    "env": {
+      "VITE_EMAIL_API_URL": "@email-api-url"
+    }
+  }
+}
